@@ -1,0 +1,27 @@
+$ ./setup.sh && ./chat-demo.sh && PATH=/workspace/nextwork-portfolio/.venv/bin:$PATH python limitations.py && ./persona-test.sh
+
+ollama version is 0.40.19
+NAME                       ID              SIZE      MODIFIED               
+qwen2.5:0.5b               a8b0c5157701    397 MB    Less than a second ago    
+--- ollama run (CLI) ---
+Cloud computing allows users to access computing resources, such as servers, storage, applications, and data, over the internet, providing on-demand services based on user needs.
+
+--- REST API: POST /api/generate ---
+AWS services include Amazon S3, Amazon EC2, and Amazon VPC.
+[17 tokens in 0.3s, all on this machine]
+WITHOUT context: As an AI language model, I don't have personal preferences or emotions. However, I can tell you that many people find Python to be one of the most popular programming languages due to its simplicity, versatility, and wide range of applications. Python is widely used in data science, machine learning, web development, and automation.
+WITH context:    Rust
+PASS: the model only knows personal facts when we put them in the prompt (-> RAG)
+captain-byte:latest        d5ce232e0051    397 MB    Less than a second ago    
+captain-byte> An S3 bucket (short for Amazon S3) is a cloud-based storage service. Think of it as a treasure trove where you can store and access digital files, like photos, documents, or videos, securely. It's like a giant digital library where any pirate treasure or treasure ship can be stored and retrieved.
+PASS: persona stays in character
+⠋ ⠹ ⠸ ⠸ ⠼ ⠴ ⠧ ⠧ ⠏ ⠏ ⠙ ⠹ ⠹ ⠸ ⠼ ⠦ ⠦ ⠧ ⠇ ⠏ ⠋ ⠙ ⠸ ⠸ ⠴ ⠴ gathering model components gathering model components 
+using existing layer sha256:c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515 
+using existing layer sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175 
+using existing layer sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e 
+creating new layer sha256:ff38fc749e84ed953a229c9e4fabb898f8d4ce0df17c34e99d13bf4c1a4cd9bd 
+creating new layer sha256:1362c6e1ec849a1a150e37d284262adca1fd9570c7b9fb70ed996d4d17c7f8a4 
+writing manifest 
+success 
+⠙ 
+[exit code 0]
